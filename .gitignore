@@ -1,0 +1,26 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment files — never commit Kroger credentials
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Android / Capacitor build artifacts
+android/local.properties
+android/.gradle
+android/build
+android/app/build
+android/capacitor-cordova-android-plugins
+android/app/src/main/assets/public
+
+# Built APKs (distribute via GitHub Releases, not in-repo)
+*.apk
